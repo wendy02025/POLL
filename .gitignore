@@ -1,0 +1,9 @@
+# Sensitive information
+AWS.txt
+db.php
+
+# Temp files
+/tmp/
+
+# OS files
+.DS_Store
