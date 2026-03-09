@@ -2,8 +2,10 @@
 session_start();
 require 'db.php';
 
-// Simple authentication
-$admin_pass = "2026";
+// Simple authentication (variable imported from db.php)
+if (!isset($admin_pass)) {
+     die("Error: Admin password not configured in db.php");
+}
 
 if (isset($_POST['logout'])) {
     unset($_SESSION['logged_in']);
